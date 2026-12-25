@@ -8,6 +8,7 @@ Stripe account: <account name>
 
 Stack
 - TanStack Start
+- pnpm as the package manager
 - Cloudflare for hosting, database, DNS and email, set up through its CLI
 - Drizzle for the database schema and migrations
 - Clerk for auth
